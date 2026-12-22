@@ -1,0 +1,65 @@
+{
+ "slug": "humbug-billy-bradford-1858",
+ "num": 9,
+ "img": "ep09.jpg",
+ "yt": "AR4-gcEZgrM",
+ "date": "2027-01-03",
+ "time": "17:00",
+ "title": "Humbug Billy and the Bradford Sweets Poisoning of 1858",
+ "h1": "Humbug Billy's Deadly Sweets",
+ "og": "Humbug Billy's Deadly Sweets (The Bradford Sweets Poisoning, 1858)",
+ "desc": "In October 1858 a Bradford market stall-holder known as Humbug Billy sold peppermint sweets laced with arsenic. More than 200 people were poisoned and about 20 died, many of them children. The true story of the five mistakes behind the Bradford sweets poisoning, and why nobody was convicted.",
+ "short": "The true story of the Bradford sweets poisoning of 1858, told in stick figures.",
+ "about": [
+  "1858 Bradford sweets poisoning",
+  "William Hardaker",
+  "Arsenic poisoning"
+ ],
+ "standfirst": "Bradford, 1858. On a Saturday night, a man at a market stall sells peppermint sweets to a queue of children. Every one of them has enough arsenic in it to kill. He has already tasted one. He feels sick. He keeps on selling.",
+ "alt": "Humbug Billy, a market sweet-seller in a red waistcoat, hands a striped humbug across his stall at night",
+ "body": "      <h2 style=\"margin-top:0\">The story</h2>\n\n      <p class=\"drop\">Bradford in the 1850s was a smoky, crowded wool town, and for a poor child a penny's worth of sweets on a Saturday night was one of the few treats going. William Hardaker sold them from a stall in the Green Market. The whole town knew him as Humbug Billy, after his best seller: the humbug, a cheap peppermint lozenge.</p>\n\n      <h2>Daff</h2>\n      <p>Billy didn't make his sweets. He bought them from a sweet-maker called Joseph Neal, who worked a few streets away. Sugar was expensive, so Neal, like many Victorian confectioners, bulked it out with plaster of Paris, a cheap white powder that was chalky, tasteless and harmless. The trade had a nickname for it: \"daff\".</p>\n\n      <h2>Five mistakes</h2>\n      <p>On 30 October 1858 Neal sent his lodger, James Archer, to Charles Hodgson's druggist's shop in Shipley to buy more daff. Hodgson was ill in bed, so the shop was being run by a new assistant, William Goddard, who had never sold daff before. Hodgson told him it was in a cask in the attic. There was more than one cask. Goddard opened the wrong one, a barrel of white arsenic whose only label was on its base, and scooped out about 12 pounds.</p>\n      <p>The man who actually made the sweets, James Appleton, mixed the powder in with the sugar, gum and peppermint and fell ill while he worked. Nobody connected it. The finished batch looked a different colour from usual. Neal saw it, and sold the sweets to Billy anyway, at a discount. That Saturday night Billy tasted one at his stall, became ill himself, and kept on selling. A later analysis found enough arsenic in a single humbug to kill two adults.</p>\n\n      <h2>Not cholera</h2>\n      <p>By Sunday children all over Bradford were being sick. Doctors first suspected cholera, which was common and looked much the same, but this outbreak didn't spread from house to house. The victims had only one thing in common: they had been to the market. A constable traced the illness, family by family, back to one stall and to Billy, who was lying ill in bed. The police followed the trail from Billy to Neal, from Neal to Archer, and from Archer to the attic in Shipley.</p>\n      <p>More than 200 people were poisoned. About 20 died, many of them children.</p>\n\n      <h2>Nobody convicted</h2>\n      <p>Goddard, Neal and Hodgson were sent for trial at York, charged with manslaughter. The judge threw out the cases against Goddard and Neal. Hodgson was tried over the death of a seven-year-old girl, and the judge stopped the case before the defence had finished; he was found not guilty. Humbug Billy was never charged, because he had been poisoned too.</p>\n\n      <div class=\"flag\"><strong>How sure are we?</strong>The outline of the story is well recorded, but some details vary between accounts. Was it 20 dead, or 21? Was the stall-holder Hardaker or Hardacre? Even the nickname on the barrel changes: some say daff, some say daft.</div>\n\n      <h2>What changed</h2>\n      <p>In 1858 almost anyone in England could buy arsenic, without a licence or questions, and mixing cheap powders into food was routine enough to have a trade name. The outrage over Bradford helped change that. The Adulteration of Food or Drink Act followed in 1860, and the Pharmacy Act of 1868 finally restricted the sale of poisons to trained chemists. It took about 20 deaths, most of them children, and a barrel with its label on the bottom.</p>\n\n      <div class=\"sources\">\n        <h3>Sources &amp; further reading</h3>\n        <p>Wikipedia, \"1858 Bradford sweets poisoning\".<br>\n        Historic UK, \"The Bradford Sweets Poisoning of 1858\".<br>\n        Royal Society of Chemistry, on arsenic in Victorian Britain.<br>\n        Contemporary newspaper reports (via Papers Past).</p>\n      </div>",
+ "facts": [
+  [
+   "Where",
+   "Bradford, Yorkshire"
+  ],
+  [
+   "When",
+   "30 October 1858"
+  ],
+  [
+   "The poison",
+   "Arsenic, mistaken for \"daff\""
+  ],
+  [
+   "Poisoned",
+   "More than 200"
+  ],
+  [
+   "Dead",
+   "About 20 (some say 21)"
+  ],
+  [
+   "Convictions",
+   "None"
+  ]
+ ],
+ "next": [
+  "../erfurt-latrine-disaster-1184/",
+  "ep07.jpg",
+  "Watch next · Ep 7",
+  "The Day the Nobles Fell into the Toilet"
+ ],
+ "release": {
+  "meta": "Bradford · 1858 · 7 min",
+  "lede": "A market stall, a queue of children, and a bag of peppermint humbugs laced with arsenic. Five mistakes, about 20 deaths, and not a single conviction. The true story of the Bradford sweets poisoning.",
+  "card_meta": "Ep 9 · Bradford, 1858",
+  "card_blurb": "Arsenic in the peppermints. Five mistakes, and nobody convicted.",
+  "soon": {
+   "when": "Coming Sunday 10 January",
+   "meta": "Ep 10 · Boston, 1919",
+   "title": "The Boston Molasses Flood",
+   "blurb": "A giant tank burst, and a wave of molasses swept through the streets. Coming next."
+  }
+ }
+}
