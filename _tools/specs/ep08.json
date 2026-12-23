@@ -1,0 +1,65 @@
+{
+ "slug": "eggnog-riot-west-point-1826",
+ "num": 8,
+ "img": "ep08.jpg",
+ "yt": "MIC6x_3vHjM",
+ "date": "2026-12-27",
+ "time": "17:00",
+ "title": "The Eggnog Riot: West Point's Christmas Mutiny of 1826",
+ "h1": "The Eggnog Riot",
+ "og": "The Eggnog Riot (West Point, Christmas 1826)",
+ "desc": "On Christmas Eve 1826, cadets at West Point smuggled whiskey into their barracks for the Christmas eggnog. By morning the North Barracks was wrecked, about 90 cadets were involved and future Confederate president Jefferson Davis was in the middle of it. The true story of the Eggnog Riot.",
+ "short": "The true story of the West Point Eggnog Riot of 1826, told in stick figures.",
+ "about": [
+  "Eggnog Riot",
+  "United States Military Academy",
+  "Jefferson Davis"
+ ],
+ "standfirst": "West Point, Christmas morning 1826. The future officers of the United States Army stagger out of their barracks, barefoot, clothes torn, still drunk. Behind them the building is wrecked. The cause? A bowl of eggnog.",
+ "alt": "Captain Hitchcock in a red dressing gown and nightcap holds a candle as a cadet bursts through a door behind him",
+ "body": "      <h2 style=\"margin-top:0\">The story</h2>\n\n      <p class=\"drop\">The United States Military Academy at West Point, on the Hudson River in New York, was where the young men who would lead America's army were trained. In 1826 there were about 260 of them, and they answered to Colonel Sylvanus Thayer: strict, serious, and remembered today as the Father of West Point. Thayer had one rule the cadets hated more than any other. No alcohol. None. Ever.</p>\n      <p>That summer America celebrated 50 years of independence, the biggest party in the nation's history, and the cadets of West Point toasted it with water. By Christmas they had a plan.</p>\n\n      <h2>The eggnog plan</h2>\n      <p>Every year the cadets made a Christmas eggnog: eggs, cream, sugar and nutmeg. This year they meant to make it properly. A few days before Christmas, some of them slipped across the river to a tavern and came back with whiskey. Jugs of it were hidden from the guards and smuggled into the North Barracks.</p>\n      <p>Thayer suspected something. On Christmas Eve he ordered two officers to sleep in the North Barracks and keep watch. One of them was Captain Ethan Allen Hitchcock. He checked the building, found it quiet, and at around midnight went to bed. As soon as his candle went out, the party started.</p>\n\n      <h2>\"Put away the grog, boys!\"</h2>\n      <p>The eggnog came out in room 28, then in room 5. Cadets crept from room to room with their tin cups, and more and more whiskey went into the bowl. At about four in the morning Hitchcock was woken by the noise. He dressed, marched down the corridor, broke up the party in room 28, and walked into room 5, full of cadets and eggnog.</p>\n      <p>At that moment the door flew open behind him and a cadet burst in, shouting: \"Put away the grog, boys! Captain Hitchcock's coming!\" Captain Hitchcock was already there. The cadet was Jefferson Davis. Hitchcock ordered him back to his room, and Davis, for once, did exactly as he was told. It probably saved his career.</p>\n\n      <h2>The barracks explode</h2>\n      <p>The rest were not so sensible. Word spread that Hitchcock was cracking down, and a building full of drunk young soldiers decided the answer was war. Some went for their weapons; some swore they would get Hitchcock. Somebody banged on his door. Then the North Barracks exploded. Windows were smashed, chairs and tables broken to pieces, plates thrown, and the banisters wrenched off the stairs.</p>\n      <p>At one point Hitchcock stood in a corridor and read them the Riot Act, an actual law, to a crowd of drunk teenagers holding bits of a staircase. It didn't help. The riot only ended when the drums beat reveille and the cadets had to fall in for roll call, barefoot, ragged and swaying in the grey light of Christmas morning.</p>\n\n      <h2>The reckoning</h2>\n      <p>Around a third of the academy, about 90 cadets, had been involved, and Thayer couldn't expel a third of West Point. The 22 worst offenders were put under house arrest, and in January 19 cadets and one soldier were court-martialed. Every one was found guilty. President John Quincy Adams agreed to show mercy to seven of them; the rest were dismissed before their careers had begun.</p>\n\n      <div class=\"flag\"><strong>How sure are we?</strong>Most accounts say Jefferson Davis was never court-martialed, because he had gone to bed when told. At least one says he was tried and found guilty, and kept at the academy only because of his record. Sources also differ on whether seven or eight cadets were shown clemency.</div>\n\n      <h2>What became of them</h2>\n      <p>Davis already had form: he had once been caught at a tavern that was off limits, and by one story nearly died falling down a ravine on the way back from another. Captain Hitchcock went on to become a general. Jefferson Davis, the cadet who shouted at exactly the wrong moment, became President of the Confederate States of America in the Civil War. And a quiet, well-behaved cadet in the year below was at West Point that Christmas too. He had nothing to do with any of it. His name was Robert E. Lee.</p>\n\n      <div class=\"sources\">\n        <h3>Sources &amp; further reading</h3>\n        <p>Wikipedia, \"Eggnog Riot\".<br>\n        James B. Agnew, <em>Eggnog Riot: The Christmas Mutiny at West Point</em> (1979).<br>\n        History.com, \"The Eggnog Riot at West Point\".<br>\n        War on the Rocks, on the Eggnog Riot.</p>\n      </div>",
+ "facts": [
+  [
+   "Where",
+   "West Point, New York"
+  ],
+  [
+   "When",
+   "24–25 December 1826"
+  ],
+  [
+   "The drink",
+   "Eggnog, with smuggled whiskey"
+  ],
+  [
+   "Involved",
+   "About 90 cadets"
+  ],
+  [
+   "Court-martialed",
+   "19 cadets and 1 soldier"
+  ],
+  [
+   "Famous names",
+   "Jefferson Davis, Robert E. Lee"
+  ]
+ ],
+ "next": [
+  "../erfurt-latrine-disaster-1184/",
+  "ep07.jpg",
+  "Watch next · Ep 7",
+  "The Day the Nobles Fell into the Toilet"
+ ],
+ "release": {
+  "meta": "West Point · 1826 · 6 min",
+  "lede": "Whiskey smuggled into the barracks, a Christmas bowl of eggnog, and a cadet who shouted the worst possible thing at the worst possible moment. The true story of West Point's Eggnog Riot.",
+  "card_meta": "Ep 8 · West Point, 1826",
+  "card_blurb": "A Christmas eggnog, smuggled whiskey, and a wrecked barracks.",
+  "soon": {
+   "when": "Coming Sunday 3 January",
+   "meta": "Ep 9 · Bradford, 1858",
+   "title": "Humbug Billy's Deadly Sweets",
+   "blurb": "Arsenic in the peppermints. Coming next."
+  }
+ }
+}
